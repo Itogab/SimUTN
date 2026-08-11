@@ -1,10 +1,4 @@
-# SimUTN — Organizador de materias UTN FRD (fork: plan de estudios vía SySACAD)
-
-Este es un fork de SimUTN para prototipar un cambio puntual: el plan de estudios (materias y
-correlativas) deja de ser un dato estático de SimUTN y pasa a resolverse a través del mock de
-SySACAD, por legajo — igual que el estado académico. Como SySACAD conoce varias carreras, no solo
-Sistemas, el plan que corresponde a un legajo depende de la carrera de ese alumno.
-
+# SimUTN — Organizador de materias UTN FRD 
 Simulador de correlativas para Ingeniería en Sistemas de Información (UTN FRD): un alumno visualiza
 qué materias tiene aprobadas, cuáles puede cursar, y planifica el resto de la carrera.
 
